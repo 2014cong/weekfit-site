@@ -1,0 +1,109 @@
+{
+ "_meta": {
+  "code": "vi",
+  "name": "Tiếng Việt",
+  "order": 1
+ },
+ "nav_features": "Tính năng",
+ "nav_privacy": "Quyền riêng tư",
+ "nav_terms": "Điều khoản",
+ "nav_support": "Hỗ trợ",
+ "meta_title": "WeekFit — Lên lịch tập tuần & nhật ký tập gym",
+ "meta_desc": "Biến tuần của bạn thành một giáo án đơn giản. Hơn 220 bài tập kèm ảnh động hướng dẫn, ghi set nhanh, kỷ lục cá nhân và AI hỗ trợ. Miễn phí trên iPhone.",
+ "hero_kicker": "ỨNG DỤNG LÊN LỊCH TẬP CHO IPHONE",
+ "hero_title_1": "Tập luyện đều đặn,",
+ "hero_title_2": "tự nhiên tiến bộ.",
+ "hero_sub": "WeekFit biến tuần của bạn thành một giáo án đơn giản — chọn ngày tập cố định, tập theo ảnh động hướng dẫn rõ ràng và ghi lại từng set trong vài giây. Gọn gàng, các tính năng cơ bản hoàn toàn miễn phí.",
+ "cta_download": "Tải trên App Store",
+ "cta_free": "Miễn phí · Dành cho iPhone",
+ "shots_alt_today": "Màn hình Hôm nay của WeekFit với lịch tập tuần",
+ "shots_alt_ai": "Giáo án tuần do AI tạo",
+ "shots_alt_exercise": "Thư viện bài tập với ảnh động hướng dẫn",
+ "f_title": "Đủ những gì bạn cần. Không thừa thứ gì.",
+ "f1_t": "Tuần của bạn, đã có kế hoạch",
+ "f1_d": "Chọn ngày tập cố định và bám theo. Đổi ngày, đánh dấu ngày nghỉ, giữ vững nhịp độ.",
+ "f2_t": "Hơn 220 bài tập kèm ảnh động",
+ "f2_d": "Mỗi bài tập có ảnh động rõ ràng và nhãn dụng cụ — tạ đòn, tạ đơn, máy, tự trọng, dây kháng lực.",
+ "f3_t": "Giáo án AI trong một phút",
+ "f3_d": "Trả lời vài câu hỏi về mục tiêu, lịch và dụng cụ — nhận ngay giáo án tuần hoàn chỉnh. Giáo án AI đầu tiên miễn phí.",
+ "f4_t": "Ghi chép không vướng bận",
+ "f4_d": "Nút bấm lớn, tự điền theo lần tập trước và đồng hồ nghỉ tiện dụng. Ghi một set chỉ với một chạm.",
+ "f5_t": "Thấy mình khỏe lên từng ngày",
+ "f5_d": "Lịch sử, kỷ lục cá nhân và khối lượng theo tuần — tiến bộ của bạn, nhìn là thấy.",
+ "f6_t": "Nói ngôn ngữ của bạn",
+ "f6_d": "Hỗ trợ 13 ngôn ngữ, đồng bộ Apple Health để buổi tập được ghi nhận ở mọi nơi.",
+ "cta2_t": "Bắt đầu ngay tuần này, đừng chờ \"một ngày nào đó\".",
+ "cta2_d": "Tải WeekFit và thiết lập tuần đầu tiên chỉ trong vài phút.",
+ "footer_rights": "© 2026 WeekFit. Bảo lưu mọi quyền.",
+ "footer_contact": "Liên hệ",
+ "legal_effective": "Hiệu lực: 02/08/2026",
+ "privacy_title": "Chính sách quyền riêng tư",
+ "terms_title": "Điều khoản sử dụng",
+ "support_title": "Hỗ trợ",
+ "support_sub": "Chúng tôi đọc mọi tin nhắn. Dưới đây là cách liên hệ và giải đáp nhanh các câu hỏi thường gặp.",
+ "support_email_t": "Gửi email cho chúng tôi",
+ "support_email_d": "Thắc mắc, báo lỗi hay góp ý — chúng tôi trả lời qua email.",
+ "support_inapp_t": "Phản hồi nhanh trong ứng dụng",
+ "support_inapp_d": "Hồ sơ → Gửi phản hồi. Tin nhắn đến chúng tôi ngay lập tức (một chiều; cần trả lời thì dùng email).",
+ "faq_title": "Câu hỏi thường gặp",
+ "faq1_q": "WeekFit có miễn phí không?",
+ "faq1_a": "Có — lên lịch, thư viện bài tập và ghi chép hoàn toàn miễn phí. Giáo án AI đầu tiên cũng miễn phí.",
+ "faq2_q": "Dữ liệu của tôi có được sao lưu không?",
+ "faq2_a": "Dữ liệu tập luyện được đồng bộ an toàn lên máy chủ, nên bạn có thể đăng nhập trên iPhone mới và tiếp tục từ chỗ đã dừng.",
+ "faq3_q": "Làm sao xóa tài khoản?",
+ "faq3_a": "Trong ứng dụng: Cài đặt → Hồ sơ → Xóa tài khoản. Dữ liệu trên máy bị xóa ngay, dữ liệu đám mây xóa trong vài giây.",
+ "faq4_q": "Có hoạt động với Apple Health không?",
+ "faq4_a": "Có, tùy chọn. Buổi tập hoàn thành có thể lưu vào Apple Health, và cân nặng được đọc để ước tính tải cho bài tự trọng.",
+ "privacy_sections": [
+  {
+   "md": "**1. Chúng tôi thu thập gì**\n\nWeekFit chỉ thu thập những thông tin cần thiết để vận hành ứng dụng:\n• Một định danh tài khoản từ Apple hoặc Google (để nhận ra bạn khi quay lại).\n• Địa chỉ email của bạn (Nếu bạn chọn, cũng có thể sử dụng địa chỉ email chuyển tiếp ẩn của Apple).\n• Dữ liệu tập luyện bạn tạo ra  : kế hoạch, buổi tập, set, kỷ lục cá nhân, bài tập và mẫu tùy chỉnh.\n• Tùy chọn trong ứng dụng của bạn (đơn vị tạ, thời gian nghỉ mặc định, âm thanh, giữ màn hình sáng)."
+  },
+  {
+   "md": "**Apple Health**\n\nTích hợp Apple Health là tùy chọn và chỉ hoạt động khi bạn bật. Khi được bật, WeekFit sẽ:\n• Đọc cân nặng, nhịp tim và năng lượng hoạt động của bạn — để hiển thị số liệu buổi tập và ước tính mức tải cho các bài tập tay không.\n• Lưu các buổi tập thể lực đã hoàn thành (kèm nhịp tim và năng lượng) vào Apple Health, để chúng hiện trong ứng dụng Sức khỏe và Thể dục.\n\nDữ liệu sức khỏe chỉ nằm trên thiết bị của bạn và trong Apple Health. Nó không bao giờ được tải lên máy chủ của chúng tôi, chia sẻ với bên thứ ba, bán hay dùng cho quảng cáo. Bạn có thể tắt bất cứ lúc nào trong cài đặt của WeekFit, hoặc quản lý quyền trong Cài đặt iPhone → Quyền riêng tư & Bảo mật → Sức khỏe."
+  },
+  {
+   "md": "**2. Dữ liệu của bạn được lưu ở đâu**\n\nDữ liệu được lưu trên thiết bị của bạn và đồng bộ lên hệ thống máy chủ phụ trợ của chúng tôi tại Supabase (cơ sở dữ liệu Postgres được lưu trữ tại Hoa Kỳ). Việc đồng bộ diễn ra qua HTTPS, và cơ sở dữ liệu được nhà cung cấp mã hóa khi lưu trữ.\n\nChúng tôi không bán hay chia sẻ dữ liệu tập luyện của bạn, và không dùng nó để chạy quảng cáo. Chúng tôi chỉ chia sẻ lượng dữ liệu giới hạn cần thiết cho các dịch vụ được mô tả bên dưới."
+  },
+  {
+   "md": "**3. Bên thứ ba và tạo kế hoạch bằng AI**\n\nCác dịch vụ sau giúp WeekFit hoạt động và chỉ nhận dữ liệu cần thiết cho chức năng của họ:\n• **Apple** — xác minh danh tính khi Đăng nhập bằng Apple.\n• **Google** — xác minh danh tính khi Đăng nhập bằng Google.\n• **Supabase** — xác thực, lưu trữ cơ sở dữ liệu và chuyển tiếp an toàn yêu cầu tạo kế hoạch AI. Đóng vai trò bên xử lý dữ liệu thay chúng tôi.\n• **OpenAI hoặc DeepSeek** — tạo kế hoạch AI tùy chọn. OpenAI được dùng ngoài App Store Trung Quốc; DeepSeek được dùng cho App Store Trung Quốc.\n\nKhi bạn nhấn Tạo kế hoạch, WeekFit gửi mục tiêu, trọng tâm, kinh nghiệm, môi trường và thiết bị tập luyện, ngày tập đã chọn, thời lượng buổi tập, ngôn ngữ ứng dụng, ghi chú tùy chọn và danh sách bài tập WeekFit phù hợp. Chúng tôi không gửi tên, địa chỉ email hay định danh tài khoản của bạn cho nhà cung cấp AI. Thông tin chỉ được dùng để tạo kế hoạch bạn yêu cầu. Không đưa thông tin cá nhân nhạy cảm hoặc bệnh sử chi tiết vào ghi chú."
+  },
+  {
+   "md": "**4. Xóa tài khoản**\n\nBạn có thể xóa tài khoản bất cứ lúc nào trong Cài đặt → Hồ sơ → Xóa tài khoản.\n\nKhi bạn nhấn Xóa:\n• Dữ liệu cục bộ trên thiết bị này bị xóa ngay lập tức.\n• Dữ liệu tập luyện trên máy chủ được xóa trong vài giây.\n• Thông tin xác thực tài khoản của bạn được gỡ bỏ ngay sau đó.\n\nNếu lúc đó bạn đang ngoại tuyến, việc xóa phía đám mây có thể được hoãn đến khi thiết bị kết nối mạng trở lại."
+  },
+  {
+   "md": "**5. Trẻ em**\n\nWeekFit không dành cho trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi."
+  },
+  {
+   "md": "**6. Thay đổi chính sách**\n\nChúng tôi có thể cập nhật chính sách này khi ứng dụng phát triển. Những thay đổi quan trọng sẽ được thể hiện qua ngày hiệu lực ở trên. Vui lòng xem lại định kỳ."
+  },
+  {
+   "md": "**7. Liên hệ**\n\nCó thắc mắc? Gửi email cho chúng tôi tại admin@weekfit.net"
+  }
+ ],
+ "terms_sections": [
+  {
+   "md": "**1. Tính khả dụng của dịch vụ**\n\nWeekFit được cung cấp theo hiện trạng. Chúng tôi luôn cố gắng duy trì dịch vụ, nhưng không thể đảm bảo hoạt động liên tục — ứng dụng phụ thuộc vào dịch vụ của Apple, Google và Supabase, các dịch vụ này có thể gặp gián đoạn riêng."
+  },
+  {
+   "md": "**2. Nội dung của bạn**\n\nCác kế hoạch, buổi tập, bài tập và mẫu tùy chỉnh mà bạn tạo ra thuộc quyền sở hữu của bạn. Bạn cấp cho WeekFit một giấy phép giới hạn để lưu trữ, truyền tải và sao lưu nội dung đó nhằm sử dụng trong ứng dụng, bao gồm đồng bộ và sử dụng giữa các thiết bị đăng nhập cùng một tài khoản."
+  },
+  {
+   "md": "**3. Sử dụng hợp lệ**\n\nVui lòng không cố phá hoại, thực hiện kỹ thuật đảo ngược hay lạm dụng dịch vụ. Không tải lên nội dung bất hợp pháp, gây hại hoặc vi phạm bản quyền dưới dạng tên bài tập, mô tả hay ghi chú tùy chỉnh."
+  },
+  {
+   "md": "**4. Không phải lời khuyên y tế**\n\nWeekFit là công cụ giúp bạn lên kế hoạch và ghi lại quá trình tập luyện. Ứng dụng không phải lời khuyên y tế, thể hình hay trị liệu. Bạn tự chịu trách nhiệm về quyết định tập luyện, kỹ thuật và sự an toàn của mình. Hãy tham khảo chuyên gia có chuyên môn trước khi bắt đầu chương trình tập mới hoặc nếu bạn có bất kỳ vấn đề sức khỏe nào."
+  },
+  {
+   "md": "**4A. Kế hoạch do AI tạo**\n\nTạo kế hoạch bằng AI là tính năng tùy chọn. Khi bạn yêu cầu một kế hoạch, WeekFit gửi các tùy chọn và ghi chú tập luyện được mô tả trong Chính sách quyền riêng tư qua Supabase đến OpenAI, hoặc DeepSeek đối với App Store Trung Quốc, chỉ để tạo kế hoạch cho bạn. Không đưa thông tin cá nhân nhạy cảm hoặc bệnh sử chi tiết vào ghi chú. Nội dung do AI tạo có thể thiếu hoặc không chính xác. Hãy kiểm tra và điều chỉnh kế hoạch trước khi tập, đồng thời tham khảo chuyên gia có chuyên môn khi phù hợp."
+  },
+  {
+   "md": "**5. Thay đổi điều khoản**\n\nChúng tôi có thể cập nhật các điều khoản này khi ứng dụng phát triển. Những thay đổi quan trọng sẽ được thể hiện qua ngày hiệu lực ở trên. Việc tiếp tục sử dụng WeekFit sau khi cập nhật đồng nghĩa bạn chấp nhận điều khoản mới."
+  },
+  {
+   "md": "**6. Luật áp dụng**\n\nCác điều khoản này được điều chỉnh bởi pháp luật bang California, Hoa Kỳ, không xét đến các nguyên tắc xung đột pháp luật."
+  },
+  {
+   "md": "**7. Liên hệ**\n\nCó thắc mắc? Gửi email cho chúng tôi tại admin@weekfit.net"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "privacy": [
+  {
+   "en": "**1. What we collect**\n\nWeekFit collects only what's needed to run the app:\n• An account identifier from Apple or Google (used to recognize you on return).\n• Your email address (or Apple's hidden relay email, if you choose that).\n• The training data you create: plans, workouts, sets, personal records, custom exercises and templates.\n• Your in-app preferences (weight unit, default rest, sound, screen-on).",
+   "vi": "**1. Chúng tôi thu thập gì**\n\nWeekFit chỉ thu thập những thông tin cần thiết để vận hành ứng dụng:\n• Một định danh tài khoản từ Apple hoặc Google (để nhận ra bạn khi quay lại).\n• Địa chỉ email của bạn (Nếu bạn chọn, cũng có thể sử dụng địa chỉ email chuyển tiếp ẩn của Apple).\n• Dữ liệu tập luyện bạn tạo ra  : kế hoạch, buổi tập, set, kỷ lục cá nhân, bài tập và mẫu tùy chỉnh.\n• Tùy chọn trong ứng dụng của bạn (đơn vị tạ, thời gian nghỉ mặc định, âm thanh, giữ màn hình sáng)."
+  },
+  {
+   "en": "**Apple Health**\n\nApple Health integration is optional and only active if you turn it on. When enabled, WeekFit:\n• Reads your body weight, heart rate, and active energy — to show workout stats and estimate load for bodyweight exercises.\n• Saves your completed strength workouts (with their heart rate and energy) to Apple Health, so they appear in the Health and Fitness apps.\n\nHealth data stays on your device and in Apple Health. It is never uploaded to our backend, shared with third parties, sold, or used for advertising. You can turn this off anytime in WeekFit's settings, or manage access in iPhone Settings → Privacy & Security → Health.",
+   "vi": "**Apple Health**\n\nTích hợp Apple Health là tùy chọn và chỉ hoạt động khi bạn bật. Khi được bật, WeekFit sẽ:\n• Đọc cân nặng, nhịp tim và năng lượng hoạt động của bạn — để hiển thị số liệu buổi tập và ước tính mức tải cho các bài tập tay không.\n• Lưu các buổi tập thể lực đã hoàn thành (kèm nhịp tim và năng lượng) vào Apple Health, để chúng hiện trong ứng dụng Sức khỏe và Thể dục.\n\nDữ liệu sức khỏe chỉ nằm trên thiết bị của bạn và trong Apple Health. Nó không bao giờ được tải lên máy chủ của chúng tôi, chia sẻ với bên thứ ba, bán hay dùng cho quảng cáo. Bạn có thể tắt bất cứ lúc nào trong cài đặt của WeekFit, hoặc quản lý quyền trong Cài đặt iPhone → Quyền riêng tư & Bảo mật → Sức khỏe."
+  },
+  {
+   "en": "**2. Where your data lives**\n\nYour data is stored on your device and synced to our backend at Supabase (Postgres database hosted in the United States). Sync is over HTTPS, and the database is encrypted at rest by the provider.\n\nWe don't sell your training data or use it to serve ads. We share only the limited data needed for the services described below.",
+   "vi": "**2. Dữ liệu của bạn được lưu ở đâu**\n\nDữ liệu được lưu trên thiết bị của bạn và đồng bộ lên hệ thống máy chủ phụ trợ của chúng tôi tại Supabase (cơ sở dữ liệu Postgres được lưu trữ tại Hoa Kỳ). Việc đồng bộ diễn ra qua HTTPS, và cơ sở dữ liệu được nhà cung cấp mã hóa khi lưu trữ.\n\nChúng tôi không bán hay chia sẻ dữ liệu tập luyện của bạn, và không dùng nó để chạy quảng cáo. Chúng tôi chỉ chia sẻ lượng dữ liệu giới hạn cần thiết cho các dịch vụ được mô tả bên dưới."
+  },
+  {
+   "en": "**3. Third parties and AI plan generation**\n\nThe following services help WeekFit work and receive only the data needed for their function:\n• **Apple** — Sign in with Apple identity check.\n• **Google** — Sign in with Google identity check.\n• **Supabase** — authentication, database hosting, and secure routing of AI plan requests. Acts as a data processor on our behalf.\n• **OpenAI or DeepSeek** — optional AI plan generation. OpenAI is used outside the China App Store; DeepSeek is used for the China App Store.\n\nWhen you tap Generate plan, WeekFit sends your training goal, focus, experience, environment and equipment, selected training days, session duration, app language, optional notes, and a list of eligible WeekFit exercises. We don't send your name, email address, or account identifier to the AI provider. The information is used to generate the requested plan. Don't include sensitive personal information or detailed medical history in your notes.",
+   "vi": "**3. Bên thứ ba và tạo kế hoạch bằng AI**\n\nCác dịch vụ sau giúp WeekFit hoạt động và chỉ nhận dữ liệu cần thiết cho chức năng của họ:\n• **Apple** — xác minh danh tính khi Đăng nhập bằng Apple.\n• **Google** — xác minh danh tính khi Đăng nhập bằng Google.\n• **Supabase** — xác thực, lưu trữ cơ sở dữ liệu và chuyển tiếp an toàn yêu cầu tạo kế hoạch AI. Đóng vai trò bên xử lý dữ liệu thay chúng tôi.\n• **OpenAI hoặc DeepSeek** — tạo kế hoạch AI tùy chọn. OpenAI được dùng ngoài App Store Trung Quốc; DeepSeek được dùng cho App Store Trung Quốc.\n\nKhi bạn nhấn Tạo kế hoạch, WeekFit gửi mục tiêu, trọng tâm, kinh nghiệm, môi trường và thiết bị tập luyện, ngày tập đã chọn, thời lượng buổi tập, ngôn ngữ ứng dụng, ghi chú tùy chọn và danh sách bài tập WeekFit phù hợp. Chúng tôi không gửi tên, địa chỉ email hay định danh tài khoản của bạn cho nhà cung cấp AI. Thông tin chỉ được dùng để tạo kế hoạch bạn yêu cầu. Không đưa thông tin cá nhân nhạy cảm hoặc bệnh sử chi tiết vào ghi chú."
+  },
+  {
+   "en": "**4. Account deletion**\n\nYou can delete your account anytime from Settings → Profile → Delete Account.\n\nWhen you tap Delete:\n• Your local data is erased from this device immediately.\n• Your training data on our backend is deleted within seconds.\n• Your authentication record is removed shortly after.\n\nIf you're offline at the time, the cloud-side deletion may be deferred until your device next reaches the network.",
+   "vi": "**4. Xóa tài khoản**\n\nBạn có thể xóa tài khoản bất cứ lúc nào trong Cài đặt → Hồ sơ → Xóa tài khoản.\n\nKhi bạn nhấn Xóa:\n• Dữ liệu cục bộ trên thiết bị này bị xóa ngay lập tức.\n• Dữ liệu tập luyện trên máy chủ được xóa trong vài giây.\n• Thông tin xác thực tài khoản của bạn được gỡ bỏ ngay sau đó.\n\nNếu lúc đó bạn đang ngoại tuyến, việc xóa phía đám mây có thể được hoãn đến khi thiết bị kết nối mạng trở lại."
+  },
+  {
+   "en": "**5. Children**\n\nWeekFit is not intended for children under 13. We do not knowingly collect personal information from children under 13.",
+   "vi": "**5. Trẻ em**\n\nWeekFit không dành cho trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi."
+  },
+  {
+   "en": "**6. Changes to this policy**\n\nWe may update this policy as the app evolves. Material changes will be reflected in the effective date above. Please review periodically.",
+   "vi": "**6. Thay đổi chính sách**\n\nChúng tôi có thể cập nhật chính sách này khi ứng dụng phát triển. Những thay đổi quan trọng sẽ được thể hiện qua ngày hiệu lực ở trên. Vui lòng xem lại định kỳ."
+  }
+ ],
+ "terms": [
+  {
+   "en": "**1. Service availability**\n\nWeekFit is provided as-is. We work to keep the service running, but we cannot guarantee uninterrupted availability — the app depends on services from Apple, Google, and Supabase, which may have their own outages.",
+   "vi": "**1. Tính khả dụng của dịch vụ**\n\nWeekFit được cung cấp theo hiện trạng. Chúng tôi luôn cố gắng duy trì dịch vụ, nhưng không thể đảm bảo hoạt động liên tục — ứng dụng phụ thuộc vào dịch vụ của Apple, Google và Supabase, các dịch vụ này có thể gặp gián đoạn riêng."
+  },
+  {
+   "en": "**2. Your content**\n\nThe plans, workouts, custom exercises, and templates you create are yours. You grant WeekFit a limited license to store, transmit, and back up that content so it can be used inside the app, including across your devices that share the same account.",
+   "vi": "**2. Nội dung của bạn**\n\nCác kế hoạch, buổi tập, bài tập và mẫu tùy chỉnh mà bạn tạo ra thuộc quyền sở hữu của bạn. Bạn cấp cho WeekFit một giấy phép giới hạn để lưu trữ, truyền tải và sao lưu nội dung đó nhằm sử dụng trong ứng dụng, bao gồm đồng bộ và sử dụng giữa các thiết bị đăng nhập cùng một tài khoản."
+  },
+  {
+   "en": "**3. Acceptable use**\n\nDon't attempt to break, reverse-engineer, or abuse the service. Don't upload illegal, harmful, or infringing content as custom exercise names, descriptions, or notes.",
+   "vi": "**3. Sử dụng hợp lệ**\n\nVui lòng không cố phá hoại, thực hiện kỹ thuật đảo ngược hay lạm dụng dịch vụ. Không tải lên nội dung bất hợp pháp, gây hại hoặc vi phạm bản quyền dưới dạng tên bài tập, mô tả hay ghi chú tùy chỉnh."
+  },
+  {
+   "en": "**4. Not medical advice**\n\nWeekFit is a tool to help you plan and log your training. It is not medical, fitness, or therapeutic advice. You are responsible for your own training decisions, technique, and safety. Consult a qualified professional before starting a new training program or if you have any medical condition.",
+   "vi": "**4. Không phải lời khuyên y tế**\n\nWeekFit là công cụ giúp bạn lên kế hoạch và ghi lại quá trình tập luyện. Ứng dụng không phải lời khuyên y tế, thể hình hay trị liệu. Bạn tự chịu trách nhiệm về quyết định tập luyện, kỹ thuật và sự an toàn của mình. Hãy tham khảo chuyên gia có chuyên môn trước khi bắt đầu chương trình tập mới hoặc nếu bạn có bất kỳ vấn đề sức khỏe nào."
+  },
+  {
+   "en": "**4A. AI-generated plans**\n\nAI plan generation is optional. When you request a plan, WeekFit sends the training preferences and notes described in our Privacy Policy through Supabase to OpenAI, or to DeepSeek for the China App Store, solely to generate your plan. Do not include sensitive personal information or detailed medical history. AI-generated content may be incomplete or incorrect. Review and adjust the plan before training, and consult a qualified professional when appropriate.",
+   "vi": "**4A. Kế hoạch do AI tạo**\n\nTạo kế hoạch bằng AI là tính năng tùy chọn. Khi bạn yêu cầu một kế hoạch, WeekFit gửi các tùy chọn và ghi chú tập luyện được mô tả trong Chính sách quyền riêng tư qua Supabase đến OpenAI, hoặc DeepSeek đối với App Store Trung Quốc, chỉ để tạo kế hoạch cho bạn. Không đưa thông tin cá nhân nhạy cảm hoặc bệnh sử chi tiết vào ghi chú. Nội dung do AI tạo có thể thiếu hoặc không chính xác. Hãy kiểm tra và điều chỉnh kế hoạch trước khi tập, đồng thời tham khảo chuyên gia có chuyên môn khi phù hợp."
+  },
+  {
+   "en": "**5. Changes to these terms**\n\nWe may update these terms as the app evolves. Material changes will be reflected in the effective date above. By continuing to use WeekFit after an update, you accept the revised terms.",
+   "vi": "**5. Thay đổi điều khoản**\n\nChúng tôi có thể cập nhật các điều khoản này khi ứng dụng phát triển. Những thay đổi quan trọng sẽ được thể hiện qua ngày hiệu lực ở trên. Việc tiếp tục sử dụng WeekFit sau khi cập nhật đồng nghĩa bạn chấp nhận điều khoản mới."
+  },
+  {
+   "en": "**6. Governing law**\n\nThese terms are governed by the laws of the State of California, United States, without regard to its conflict-of-law principles.",
+   "vi": "**6. Luật áp dụng**\n\nCác điều khoản này được điều chỉnh bởi pháp luật bang California, Hoa Kỳ, không xét đến các nguyên tắc xung đột pháp luật."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{page_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<link rel="icon" type="image/png" href="{{root}}assets/img/icon.png">
+<link rel="apple-touch-icon" href="{{root}}assets/img/icon.png">
+<link rel="canonical" href="{{canonical}}">
+{{hreflang_tags}}
+<meta property="og:title" content="{{page_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:image" content="{{site_url}}/assets/img/icon.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="{{root}}assets/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="{{home}}">
+    <img src="{{root}}assets/img/icon.png" alt="WeekFit" width="34" height="34">
+    <span>WeekFit</span>
+  </a>
+  <nav class="links">
+    <a href="{{home}}#features">{{nav_features}}</a>
+    <a href="{{home}}privacy/">{{nav_privacy}}</a>
+    <a href="{{home}}terms/">{{nav_terms}}</a>
+    <a href="{{home}}support/">{{nav_support}}</a>
+  </nav>
+  <div class="lang">{{lang_switcher}}</div>
+</header>
+
+{{content}}
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="{{root}}assets/img/icon.png" alt="" width="28" height="28">
+      <span>WeekFit</span>
+    </div>
+    <nav class="footer-links">
+      <a href="{{home}}privacy/">{{nav_privacy}}</a>
+      <a href="{{home}}terms/">{{nav_terms}}</a>
+      <a href="{{home}}support/">{{nav_support}}</a>
+      <a href="mailto:admin@weekfit.net">{{footer_contact}}</a>
+    </nav>
+    <p class="footer-note">{{footer_rights}}</p>
+  </div>
+</footer>
+</body>
+</html>

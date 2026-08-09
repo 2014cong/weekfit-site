@@ -1,0 +1,109 @@
+{
+ "_meta": {
+  "code": "en",
+  "name": "English",
+  "order": 0
+ },
+ "nav_features": "Features",
+ "nav_privacy": "Privacy",
+ "nav_terms": "Terms",
+ "nav_support": "Support",
+ "meta_title": "WeekFit — Weekly workout planner & gym log",
+ "meta_desc": "Turn your week into a simple training plan. 220+ exercises with animated guides, fast set logging, personal records, and an optional AI coach. Free on iPhone.",
+ "hero_kicker": "WORKOUT PLANNER FOR IPHONE",
+ "hero_title_1": "Train consistently.",
+ "hero_title_2": "Progress naturally.",
+ "hero_sub": "WeekFit turns your week into a simple training plan — pick fixed training days, follow clean animated guides, and log every set in seconds. No clutter, no paywall on the basics.",
+ "cta_download": "Download on the App Store",
+ "cta_free": "Free · for iPhone",
+ "shots_alt_today": "WeekFit Today screen with weekly plan",
+ "shots_alt_ai": "AI generated weekly plan",
+ "shots_alt_exercise": "Exercise library with animated guides",
+ "f_title": "Everything you need. Nothing you don't.",
+ "f1_t": "Your week, planned",
+ "f1_d": "Set fixed training days and follow them. Swap days, mark rest days, and keep the rhythm going.",
+ "f2_t": "220+ exercises, animated",
+ "f2_d": "Every exercise comes with a clean animation and equipment tags — barbell, dumbbell, machines, bodyweight, bands.",
+ "f3_t": "AI plan in a minute",
+ "f3_d": "Answer a few questions about your goal, schedule and equipment — get a complete weekly plan. Your first AI plan is free.",
+ "f4_t": "Logging without friction",
+ "f4_d": "Big buttons, auto-prefill from last time, and a rest timer that just works. Log a set in one tap.",
+ "f5_t": "Watch yourself get stronger",
+ "f5_d": "History, personal records and weekly volume — your progress, visible at a glance.",
+ "f6_t": "Speaks your language",
+ "f6_d": "Available in 13 languages, with Apple Health sync so your workouts count everywhere.",
+ "cta2_t": "Start this week, not \"someday\".",
+ "cta2_d": "Download WeekFit and set up your first week in minutes.",
+ "footer_rights": "© 2026 WeekFit. All rights reserved.",
+ "footer_contact": "Contact",
+ "legal_effective": "Effective: August 2, 2026",
+ "privacy_title": "Privacy Policy",
+ "terms_title": "Terms of Use",
+ "support_title": "Support",
+ "support_sub": "We read every message. Here's how to reach us and quick answers to common questions.",
+ "support_email_t": "Email us",
+ "support_email_d": "For questions, bug reports or ideas — we reply to email.",
+ "support_inapp_t": "Quick feedback in the app",
+ "support_inapp_d": "Profile → Send feedback. It reaches us instantly (one-way; use email if you need a reply).",
+ "faq_title": "Common questions",
+ "faq1_q": "Is WeekFit free?",
+ "faq1_a": "Yes — planning, the exercise library and logging are fully free. Your first AI-generated plan is free too.",
+ "faq2_q": "Is my data backed up?",
+ "faq2_a": "Your training data syncs securely to our backend, so you can sign in on a new iPhone and pick up where you left off.",
+ "faq3_q": "How do I delete my account?",
+ "faq3_a": "In the app: Settings → Profile → Delete Account. Local data is erased immediately and cloud data within seconds.",
+ "faq4_q": "Does it work with Apple Health?",
+ "faq4_a": "Yes, optionally. Completed workouts can be saved to Apple Health, and body weight can be read to estimate bodyweight-exercise load.",
+ "privacy_sections": [
+  {
+   "md": "**1. What we collect**\n\nWeekFit collects only what's needed to run the app:\n• An account identifier from Apple or Google (used to recognize you on return).\n• Your email address (or Apple's hidden relay email, if you choose that).\n• The training data you create: plans, workouts, sets, personal records, custom exercises and templates.\n• Your in-app preferences (weight unit, default rest, sound, screen-on)."
+  },
+  {
+   "md": "**Apple Health**\n\nApple Health integration is optional and only active if you turn it on. When enabled, WeekFit:\n• Reads your body weight, heart rate, and active energy — to show workout stats and estimate load for bodyweight exercises.\n• Saves your completed strength workouts (with their heart rate and energy) to Apple Health, so they appear in the Health and Fitness apps.\n\nHealth data stays on your device and in Apple Health. It is never uploaded to our backend, shared with third parties, sold, or used for advertising. You can turn this off anytime in WeekFit's settings, or manage access in iPhone Settings → Privacy & Security → Health."
+  },
+  {
+   "md": "**2. Where your data lives**\n\nYour data is stored on your device and synced to our backend at Supabase (Postgres database hosted in the United States). Sync is over HTTPS, and the database is encrypted at rest by the provider.\n\nWe don't sell your training data or use it to serve ads. We share only the limited data needed for the services described below."
+  },
+  {
+   "md": "**3. Third parties and AI plan generation**\n\nThe following services help WeekFit work and receive only the data needed for their function:\n• **Apple** — Sign in with Apple identity check.\n• **Google** — Sign in with Google identity check.\n• **Supabase** — authentication, database hosting, and secure routing of AI plan requests. Acts as a data processor on our behalf.\n• **OpenAI or DeepSeek** — optional AI plan generation. OpenAI is used outside the China App Store; DeepSeek is used for the China App Store.\n\nWhen you tap Generate plan, WeekFit sends your training goal, focus, experience, environment and equipment, selected training days, session duration, app language, optional notes, and a list of eligible WeekFit exercises. We don't send your name, email address, or account identifier to the AI provider. The information is used to generate the requested plan. Don't include sensitive personal information or detailed medical history in your notes."
+  },
+  {
+   "md": "**4. Account deletion**\n\nYou can delete your account anytime from Settings → Profile → Delete Account.\n\nWhen you tap Delete:\n• Your local data is erased from this device immediately.\n• Your training data on our backend is deleted within seconds.\n• Your authentication record is removed shortly after.\n\nIf you're offline at the time, the cloud-side deletion may be deferred until your device next reaches the network."
+  },
+  {
+   "md": "**5. Children**\n\nWeekFit is not intended for children under 13. We do not knowingly collect personal information from children under 13."
+  },
+  {
+   "md": "**6. Changes to this policy**\n\nWe may update this policy as the app evolves. Material changes will be reflected in the effective date above. Please review periodically."
+  },
+  {
+   "md": "**7. Contact**\n\nQuestions? Email us at admin@weekfit.net"
+  }
+ ],
+ "terms_sections": [
+  {
+   "md": "**1. Service availability**\n\nWeekFit is provided as-is. We work to keep the service running, but we cannot guarantee uninterrupted availability — the app depends on services from Apple, Google, and Supabase, which may have their own outages."
+  },
+  {
+   "md": "**2. Your content**\n\nThe plans, workouts, custom exercises, and templates you create are yours. You grant WeekFit a limited license to store, transmit, and back up that content so it can be used inside the app, including across your devices that share the same account."
+  },
+  {
+   "md": "**3. Acceptable use**\n\nDon't attempt to break, reverse-engineer, or abuse the service. Don't upload illegal, harmful, or infringing content as custom exercise names, descriptions, or notes."
+  },
+  {
+   "md": "**4. Not medical advice**\n\nWeekFit is a tool to help you plan and log your training. It is not medical, fitness, or therapeutic advice. You are responsible for your own training decisions, technique, and safety. Consult a qualified professional before starting a new training program or if you have any medical condition."
+  },
+  {
+   "md": "**4A. AI-generated plans**\n\nAI plan generation is optional. When you request a plan, WeekFit sends the training preferences and notes described in our Privacy Policy through Supabase to OpenAI, or to DeepSeek for the China App Store, solely to generate your plan. Do not include sensitive personal information or detailed medical history. AI-generated content may be incomplete or incorrect. Review and adjust the plan before training, and consult a qualified professional when appropriate."
+  },
+  {
+   "md": "**5. Changes to these terms**\n\nWe may update these terms as the app evolves. Material changes will be reflected in the effective date above. By continuing to use WeekFit after an update, you accept the revised terms."
+  },
+  {
+   "md": "**6. Governing law**\n\nThese terms are governed by the laws of the State of California, United States, without regard to its conflict-of-law principles."
+  },
+  {
+   "md": "**7. Contact**\n\nQuestions? Email us at admin@weekfit.net"
+  }
+ ]
+}
