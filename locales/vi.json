@@ -15,7 +15,7 @@
  "hero_title_2": "tự nhiên tiến bộ.",
  "hero_sub": "WeekFit biến tuần của bạn thành một giáo án đơn giản — chọn ngày tập cố định, tập theo ảnh động hướng dẫn rõ ràng và ghi lại từng set trong vài giây. Gọn gàng, các tính năng cơ bản hoàn toàn miễn phí.",
  "cta_download": "Tải trên App Store",
- "cta_free": "Miễn phí · Dành cho iPhone",
+ "cta_free": "Miễn phí tải về · Dành cho iPhone",
  "shots_alt_today": "Màn hình Hôm nay của WeekFit với lịch tập tuần",
  "shots_alt_ai": "Giáo án tuần do AI tạo",
  "shots_alt_exercise": "Thư viện bài tập với ảnh động hướng dẫn",
@@ -47,7 +47,7 @@
  "support_inapp_d": "Hồ sơ → Gửi phản hồi. Tin nhắn đến chúng tôi ngay lập tức (một chiều; cần trả lời thì dùng email).",
  "faq_title": "Câu hỏi thường gặp",
  "faq1_q": "WeekFit có miễn phí không?",
- "faq1_a": "Có — lên lịch, thư viện bài tập và ghi chép hoàn toàn miễn phí. Giáo án AI đầu tiên cũng miễn phí.",
+ "faq1_a": "Đăng ký trước ngày 31/08/2026, WeekFit miễn phí trọn đời cho bạn. Sau thời điểm đó, các tính năng thường dùng vẫn miễn phí: ghi buổi tập, tạo giáo án tuần, tạo routine lẻ và xem lịch sử. Chỉ một số ít tính năng cao cấp — như video người thật hướng dẫn động tác — sẽ cần gói thuê bao.",
  "faq2_q": "Dữ liệu của tôi có được sao lưu không?",
  "faq2_a": "Dữ liệu tập luyện được đồng bộ an toàn lên máy chủ, nên bạn có thể đăng nhập trên iPhone mới và tiếp tục từ chỗ đã dừng.",
  "faq3_q": "Làm sao xóa tài khoản?",
@@ -105,5 +105,6 @@
   {
    "md": "**7. Liên hệ**\n\nCó thắc mắc? Gửi email cho chúng tôi tại admin@weekfit.net"
   }
- ]
+ ],
+ "hero_offer": "🎁 Đăng ký trước 31/08/2026 — miễn phí trọn đời."
 }

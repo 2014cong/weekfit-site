@@ -44,6 +44,12 @@ a{color:inherit;text-decoration:none}
 }
 .btn-appstore:hover{transform:translateY(-1px);box-shadow:0 14px 30px -12px rgba(17,17,20,.55)}
 .cta-note{font-size:13px;color:var(--sub)}
+.offer-chip{
+  display:inline-block;font-size:13.5px;font-weight:700;color:#B05515;
+  background:var(--spark-soft);border:1px solid #F4DECB;
+  padding:7px 14px;border-radius:99px;
+}
+.cta2 .offer-chip{margin-bottom:20px}
 
 .shots{
   margin:52px auto 0;display:flex;justify-content:center;align-items:flex-end;gap:26px;

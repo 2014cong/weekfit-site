@@ -15,7 +15,7 @@
  "hero_title_2": "Progress naturally.",
  "hero_sub": "WeekFit turns your week into a simple training plan — pick fixed training days, follow clean animated guides, and log every set in seconds. No clutter, no paywall on the basics.",
  "cta_download": "Download on the App Store",
- "cta_free": "Free · for iPhone",
+ "cta_free": "Free to download · for iPhone",
  "shots_alt_today": "WeekFit Today screen with weekly plan",
  "shots_alt_ai": "AI generated weekly plan",
  "shots_alt_exercise": "Exercise library with animated guides",
@@ -47,7 +47,7 @@
  "support_inapp_d": "Profile → Send feedback. It reaches us instantly (one-way; use email if you need a reply).",
  "faq_title": "Common questions",
  "faq1_q": "Is WeekFit free?",
- "faq1_a": "Yes — planning, the exercise library and logging are fully free. Your first AI-generated plan is free too.",
+ "faq1_a": "Sign up before August 31, 2026 and WeekFit is free for you — for life. After that, the everyday features stay free: logging workouts, creating weekly plans, building single routines, and viewing your history. Only a small set of premium extras — like real-person exercise videos — will require a subscription.",
  "faq2_q": "Is my data backed up?",
  "faq2_a": "Your training data syncs securely to our backend, so you can sign in on a new iPhone and pick up where you left off.",
  "faq3_q": "How do I delete my account?",
@@ -105,5 +105,6 @@
   {
    "md": "**7. Contact**\n\nQuestions? Email us at admin@weekfit.net"
   }
- ]
+ ],
+ "hero_offer": "🎁 Sign up before Aug 31, 2026 — free for life."
 }
